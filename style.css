@@ -1,0 +1,365 @@
+/* =====================
+   GLOBAL RESET
+===================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI', Arial, sans-serif;
+    background:#e5e7eb;   /* soft gray dashboard tone */
+    min-height:100vh;
+    color:#111827;
+}
+
+/* =====================
+   ANIMATION (subtle)
+===================== */
+@keyframes fadeIn{
+    from{opacity:.3;transform:translateY(8px);}
+    to{opacity:1;transform:translateY(0);}
+}
+
+/* =====================
+   GENERIC PAGE CONTAINER
+===================== */
+.container{
+    width:520px;
+    margin:60px auto;
+    background:#ffffff;
+    padding:28px;
+    border-radius:10px;
+    border:1px solid #d1d5db;
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+    animation:fadeIn .25s ease-out;
+}
+
+/* =====================
+   TITLES
+===================== */
+h2{
+    text-align:center;
+    margin-bottom:14px;
+    color:#1f2937;
+    font-weight:700;
+}
+
+/* =====================
+   INPUTS & FORM FIELDS
+===================== */
+input,
+select{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border-radius:6px;
+    border:1px solid #cbd5e1;
+    background:#f9fafb;
+    font-size:14px;
+    transition:border-color .2s;
+}
+
+input:focus,
+select:focus{
+    outline:none;
+    border-color:#2563eb;
+    background:#ffffff;
+}
+
+input::placeholder{color:#9ca3af;}
+
+/* =====================
+   BUTTONS
+===================== */
+button,
+.btn-primary{
+    display:block;
+    width:100%;
+    padding:12px;
+    margin-top:14px;
+
+    border:none;
+    border-radius:6px;
+
+    font-size:14px;
+    font-weight:600;
+
+    color:#ffffff;
+    background:#2563eb; /* corporate blue */
+
+    cursor:pointer;
+    text-align:center;
+    text-decoration:none;
+
+    transition:background .15s, transform .1s;
+}
+
+button:hover,
+.btn-primary:hover{
+    background:#1d4ed8;
+}
+
+/* tombol kembali */
+.btn-back{
+    background:#374151;
+}
+
+.btn-back:hover{
+    background:#111827;
+}
+
+/* tombol logout */
+.logout{
+    background:#dc2626 !important;
+}
+
+.logout:hover{
+    background:#b91c1c !important;
+}
+
+/* =====================
+   MENU DASHBOARD
+===================== */
+.menu{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    margin-top:8px;
+}
+
+.menu-card{
+    display:block;
+    width:100%;
+    padding:12px;
+
+    border-radius:6px;
+    border:1px solid #d1d5db;
+
+    background:#f9fafb;
+    color:#111827;
+
+    font-size:14px;
+    font-weight:600;
+
+    text-decoration:none;
+    text-align:center;
+
+    transition:background .15s, border .15s;
+}
+
+.menu-card:hover{
+    background:#e5e7eb;
+    border-color:#9ca3af;
+}
+
+/* =====================
+   NOTIFICATION BLOCK
+===================== */
+.notif{
+    padding:12px;
+    border-radius:8px;
+    margin-bottom:12px;
+    text-align:center;
+    font-size:13px;
+    font-weight:600;
+}
+
+.notif.success{
+    background:#ecfdf5;
+    border:1px solid #34d399;
+    color:#065f46;
+}
+
+.notif.error{
+    background:#fef2f2;
+    border:1px solid #ef4444;
+    color:#7f1d1d;
+}
+
+.notif.warning{
+    background:#fff7ed;
+    border:1px solid #fb923c;
+    color:#7c2d12;
+}
+
+/* =====================
+   TABLE STYLE
+===================== */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+}
+
+th{
+    background:#f3f4f6;
+    padding:10px;
+    border-bottom:1px solid #d1d5db;
+    font-size:13px;
+    color:#374151;
+}
+
+td{
+    padding:10px;
+    border-top:1px solid #e5e7eb;
+    font-size:13px;
+}
+
+/* stok warna */
+.text-green{color:#047857;font-weight:700;}
+.text-red{color:#b91c1c;font-weight:700;}
+
+/* =====================
+   LOGIN PAGE
+===================== */
+.login-bg{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-height:100vh;
+}
+
+.login-card{
+    width:420px;
+    padding:26px;
+
+    background:#ffffff;
+    border-radius:10px;
+    border:1px solid #d1d5db;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+}
+
+.login-title{
+    text-align:center;
+    margin-bottom:4px;
+    color:#111827;
+    font-size:20px;
+    font-weight:700;
+}
+
+.subtitle{
+    text-align:center;
+    color:#6b7280;
+    font-size:12px;
+    margin-bottom:8px;
+}
+
+.login-card label{
+    margin-top:8px;
+    font-size:12px;
+    font-weight:600;
+    color:#374151;
+}
+
+.btn-login{
+    margin-top:14px;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media(max-width:768px){
+
+    .container{
+        width:94%;
+        margin:18px auto;
+        padding:22px;
+    }
+
+    table{
+        font-size:12px;
+    }
+
+    th,td{
+        padding:8px;
+    }
+}
+
+@media(max-width:420px){
+
+    .container{
+        width:96%;
+        padding:18px;
+    }
+
+    button,
+    .btn-primary{
+        padding:11px;
+        font-size:13px;
+    }
+}
+
+/* =====================
+   DASHBOARD TOP BAR
+===================== */
+
+.topbar{
+    width:100%;
+    background:#111827;
+    color:#f9fafb;
+
+    padding:12px 18px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    border-bottom:1px solid #1f2937;
+}
+
+.topbar-left{
+    display:flex;
+    gap:10px;
+    align-items:center;
+    font-size:14px;
+}
+
+.app-title{
+    font-weight:700;
+    letter-spacing:.3px;
+}
+
+.divider{
+    opacity:.6;
+}
+
+.module-title{
+    color:#d1d5db;
+}
+
+.topbar-right{
+    display:flex;
+    gap:8px;
+    align-items:center;
+}
+
+/* username badge */
+.user-badge{
+    padding:6px 10px;
+    border-radius:6px;
+    background:#1f2937;
+    border:1px solid #374151;
+    font-size:13px;
+}
+
+/* logout button kecil */
+.btn-top-logout{
+    padding:6px 10px;
+    border-radius:6px;
+
+    background:#dc2626;
+    border:1px solid #b91c1c;
+
+    color:#fff;
+    font-size:13px;
+    text-decoration:none;
+
+    transition:.15s;
+}
+
+.btn-top-logout:hover{
+    background:#b91c1c;
+}
